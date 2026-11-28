@@ -70,19 +70,21 @@ Building scalable backend applications and clean, maintainable software.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdulla7mohamed&theme=dracula&hide_border=true&area=true" />
+<img width="100%" src="https://gitshine.com/card/abdulla7mohamed?theme=dark" alt="GitHub Contribution Activity" />
 
 </div>
 
 ---
 
+
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=abdulla7mohamed&theme=dracula&no-frame=true&no-bg=true&row=1&column=6" />
+<img src="https://trophy.ryglcloud.net/?username=abdulla7mohamed&theme=dracula&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Profile Trophies" />
 
 </div>
+
 
 ---
 
